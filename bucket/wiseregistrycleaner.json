@@ -5,7 +5,7 @@
     "license": "Proprietary",
     "url": "https://downloads.wisecleaner.com/soft/WRCFree_12.0.2.740.zip",
     "hash": "2530a563d4ff99b488b6d5766efe38b55f3d5d846f4723c18e6b467e11364395",
-    "extract_dir": "WRCFree_12.0.2.740\\WRCFree_12.0.2.740(x64)",
+    "extract_dir": "WRCFree_12.0.2.740",
     "shortcuts": [
         [
             "WiseRegCleaner.exe",
@@ -19,6 +19,6 @@
     },
     "autoupdate": {
         "url": "https://downloads.wisecleaner.com/soft/WRCFree_$version.zip",
-        "extract_dir": "WRCFree_$version\\WRCFree_$version(x64)"
+        "extract_dir": "WRCFree_$version"
     }
 }
