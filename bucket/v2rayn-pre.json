@@ -1,10 +1,10 @@
 {
-    "version": "8.0.5",
+    "version": "8.0.6",
     "description": "A V2Ray client for Windows, support Xray & v2fly core.",
     "homepage": "https://github.com/2dust/v2rayN",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-desktop.zip",
-    "hash": "38d59a5ecf7ada82ddbfa07019d296ba63e909d9e5c87ccf6f9229e1e1548d2e",
+    "url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-64-desktop.zip",
+    "hash": "62b151ac9d79de0e135cc3fa9adf2a3dfb6bfbaed849b3e2fe8b92f185b0a39c",
     "extract_dir": "v2rayN-windows-64",
     "shortcuts": [
         [
