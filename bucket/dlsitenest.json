@@ -4,7 +4,7 @@
     "homepage": "https://www.dlsite.com/home/guide/dlnest?locale=en_US",
     "license": "Proprietary",
     "url": "https://www.dlsite.com/modpub/nest/releases/dlsitenest-v2.0.35-win32-x64.exe",
-    "hash": "713942ac8eb64683c38d82fc91058894c66dce13aa0a39b6bf76e35cdd0d22a5",
+    "hash": "3875c988d9762d26f7022e0b0b98617df374ebd7242427cc61c5fa1caae2c1bd",
     "pre_install": [
         "Expand-7zipArchive \"$dir\\dlsitenest-v$version-win32-x64.exe\" \"$dir\"",
         "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\dlsitenest-v$version-win32-x64.exe\" -Recurse"
