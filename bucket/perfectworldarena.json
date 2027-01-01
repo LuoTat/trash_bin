@@ -1,10 +1,10 @@
 {
-    "version": "1.0.26111211_10",
+    "version": "1.0.26111211_13",
     "description": "完美世界竞技平台-专业赛事对战平台",
     "homepage": "https://pvp.wanmei.com/",
     "license": "Proprietary",
-    "url": "https://client.wmpvp.com/download/perfectworldarena_win32_v1.0.26111211_10.zip",
-    "hash": "35008372173e1dc6217c91e8ae8400ba8e3f1f91c6155e76b31529490a158e4d",
+    "url": "https://client.wmpvp.com/download/perfectworldarena_win32_v1.0.26111211_13.zip",
+    "hash": "d7382a7e9c7c8c44a96ee98a73b53af497fcf26fad4fc794cb975503e6e10259",
     "shortcuts": [
         [
             "完美世界竞技平台.exe",
